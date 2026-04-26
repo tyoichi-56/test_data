@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>スマートホームメニュー</title>
+<style>
+    body {
+        margin: 0;
+        font-family: sans-serif;
+        background: #111;
+        color: white;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(5, 150px);
+        grid-template-rows: repeat(2, 150px);
+        gap: 15px;
+    }
+
+    .tile {
+        background: #222;
+        border-radius: 15px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        cursor: pointer;
+        transition: 0.2s;
+    }
+
+    .tile:hover {
+        background: #444;
+        transform: scale(1.05);
+    }
+
+    .icon {
+        font-size: 40px;
+        margin-bottom: 10px;
+    }
+
+    .label {
+        font-size: 16px;
+    }
+</style>
+</head>
+<body>
+
+<div class="grid">
+    <div class="tile"><div class="icon">💡</div><div class="label">照明</div></div>
+    <div class="tile"><div class="icon">🌡️</div><div class="label">温度</div></div>
+    <div class="tile"><div class="icon">🔒</div><div class="label">ロック</div></div>
+    <div class="tile"><div class="icon">📷</div><div class="label">カメラ</div></div>
+    <div class="tile"><div class="icon">🔊</div><div class="label">スピーカー</div></div>
+
+    <div class="tile"><div class="icon">🪟</div><div class="label">カーテン</div></div>
+    <div class="tile"><div class="icon">🌀</div><div class="label">空調</div></div>
+    <div class="tile"><div class="icon">🚪</div><div class="label">ドア</div></div>
+    <div class="tile"><div class="icon">🔥</div><div class="label">ヒーター</div></div>
+    <div class="tile"><div class="icon">⚡</div><div class="label">電源</div></div>
+</div>
+
+</body>
+</html>
